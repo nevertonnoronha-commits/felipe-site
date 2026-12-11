@@ -3839,3 +3839,11 @@ body.drawer-open .mobile-cta-bar {
       o motivo — e deixava o link 2px fora de alinhamento em relacao
       aos cards vizinhos. Padding unificado. */
 .srv-card--tall { padding: 1.6rem 1.65rem 1.55rem; }
+
+/* Credito Luaya na ultima linha do rodape */
+.site-footer .credito-luaya { display: inline-flex; align-items: center; gap: .3em; min-height: 44px; font-size: 0.78rem; color: var(--c-text-dim); text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: text-decoration-color var(--dur-base) var(--ease-out); }
+.credito-luaya__simbolo { width: .95em; height: .95em; position: relative; top: .1em; flex: none; }
+.credito-luaya__ponto { transition: fill var(--dur-base) var(--ease-out); }
+.site-footer .credito-luaya:hover, .site-footer .credito-luaya:focus-visible { text-decoration-color: currentColor; }
+.credito-luaya:hover .credito-luaya__ponto, .credito-luaya:focus-visible .credito-luaya__ponto { fill: var(--c-gold); }
+@media (prefers-reduced-motion: reduce) { .site-footer .credito-luaya, .credito-luaya__ponto { transition: none; } }
